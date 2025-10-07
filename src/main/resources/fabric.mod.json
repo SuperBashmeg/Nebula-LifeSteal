@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "nebula_life_steal",
+  "version": "${version}",
+  "name": "Nebula Life Steal",
+  "description": "Custom lifesteal mod for private server",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/nebula_life_steal/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "net.nebulabyte.nebula_life_steal.client.Nebula_life_stealDataGenerator"
+    ],
+    "client": [
+      "net.nebulabyte.nebula_life_steal.client.Nebula_life_stealClient"
+    ],
+    "main": [
+      "net.nebulabyte.nebula_life_steal.Nebula_life_steal"
+    ]
+  },
+  "mixins": [
+    "nebula_life_steal.mixins.json",
+    {
+      "config": "nebula_life_steal.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

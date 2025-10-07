@@ -1,0 +1,22 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2025-10-07 21:41:19 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/beacon": {
+    "criteria": {
+      "has_nether_star": "2025-10-07 21:41:38 +0200"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:snowy_taiga": "2025-10-07 21:41:20 +0200",
+      "minecraft:snowy_beach": "2025-10-07 21:41:39 +0200"
+    },
+    "done": false
+  },
+  "DataVersion": 4554
+}
